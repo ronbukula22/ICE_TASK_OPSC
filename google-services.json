@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "104264455946",
+    "project_id": "ssoauth-92f92",
+    "storage_bucket": "ssoauth-92f92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104264455946:android:2f27b7e0de16536df30cf3",
+        "android_client_info": {
+          "package_name": "com.example.ice_task_sso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCllksngh6PiHJIk8GKtUxfWMHrN_zRXMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104264455946:android:adfc2db802bca51ef30cf3",
+        "android_client_info": {
+          "package_name": "com.example.sso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCllksngh6PiHJIk8GKtUxfWMHrN_zRXMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

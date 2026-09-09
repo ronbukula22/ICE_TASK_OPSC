@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ICE_TASK_SSO</string>
+    <string name="Title">Log In to ClickOnce</string>
+    <string name="E_Mail">E-Mail</string>
+    <string name="Continue_With_SSO">Continue with SSO</string>
+    <string name="Continue_With_Google">Continue with Google</string>
+    <string name= "Continue_With_Microsoft">Continue With Microsoft</string>
+    <string name= "Success">Sign In Successful</string>
+    <string name= "Fail">Sign In Failed</string>
+    <string name="default_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID</string>
+</resources>
